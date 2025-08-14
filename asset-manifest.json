@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Porsche_Clone_Frontend/static/css/main.c39fb4ca.css",
+    "main.js": "/Porsche_Clone_Frontend/static/js/main.13332189.js",
+    "static/js/787.4cfb30b9.chunk.js": "/Porsche_Clone_Frontend/static/js/787.4cfb30b9.chunk.js",
+    "index.html": "/Porsche_Clone_Frontend/index.html",
+    "main.c39fb4ca.css.map": "/Porsche_Clone_Frontend/static/css/main.c39fb4ca.css.map",
+    "main.13332189.js.map": "/Porsche_Clone_Frontend/static/js/main.13332189.js.map",
+    "787.4cfb30b9.chunk.js.map": "/Porsche_Clone_Frontend/static/js/787.4cfb30b9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c39fb4ca.css",
+    "static/js/main.13332189.js"
+  ]
+}
